@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Post-Production Pipeline</title>
+  <desc id="wf-desc">Five-stage video editing workflow from raw footage ingest to multi-format delivery.</desc>
+
+  <defs>
+    <linearGradient id="wfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131316"/>
+      <stop offset="100%" stop-color="#0D0D0F"/>
+    </linearGradient>
+    <linearGradient id="stepBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8A84C"/>
+      <stop offset="100%" stop-color="#F7C66C"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, monospace;
+    }
+  </style>
+
+  <!-- Outer Panel -->
+  <rect x="1" y="1" width="1198" height="226" rx="16" fill="url(#wfBg)" stroke="#2A2926" stroke-width="1.2"/>
+
+  <!-- Header Bar -->
+  <circle cx="32" cy="30" r="3.5" fill="#E8A84C"/>
+  <text class="mono" x="44" y="34" font-size="11" letter-spacing="1.2">
+    <tspan font-weight="600" letter-spacing="1.4" fill="#F2C070">POST-PRODUCTION PIPELINE</tspan>
+    <tspan dx="12" fill="#736E66">·  RAW FOOTAGE TO FEED-READY MASTER</tspan>
+  </text>
+  <text class="mono" x="1172" y="34" text-anchor="end" font-size="10.5" letter-spacing="1.1" fill="#A8A298">TURNAROUND: 24–72 HRS</text>
+  <line x1="28" y1="50" x2="1172" y2="50" stroke="#242320" stroke-width="1"/>
+
+  <!-- Stage 01 -->
+  <g transform="translate(28, 70)">
+    <rect x="0" y="0" width="208" height="132" rx="11" fill="#17171B" stroke="#2C2A26" stroke-width="1"/>
+    <rect x="0" y="0" width="60" height="3" rx="1.5" fill="url(#stepBar)"/>
+    <text class="mono" x="18" y="30" font-size="11" font-weight="700" fill="#E8A84C">01</text>
+    <!-- Folder Icon -->
+    <path d="M172 19h8l2.5 3H192v11h-20V19z" fill="none" stroke="#E8A84C" stroke-width="1.4" stroke-linejoin="round"/>
+    <text class="sans" x="18" y="60" font-size="16" font-weight="700" fill="#F4F1EA">Ingest &amp; Audit</text>
+    <text class="sans" x="18" y="84" font-size="12" fill="#A8A298">Organize footage, sync</text>
+    <text class="sans" x="18" y="102" font-size="12" fill="#A8A298">audio, pull top hook takes</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M242 136 L252 136 M248 131 L253 136 L248 141" fill="none" stroke="#E8A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+
+  <!-- Stage 02 -->
+  <g transform="translate(259, 70)">
+    <rect x="0" y="0" width="208" height="132" rx="11" fill="#17171B" stroke="#2C2A26" stroke-width="1"/>
+    <rect x="0" y="0" width="96" height="3" rx="1.5" fill="url(#stepBar)"/>
+    <text class="mono" x="18" y="30" font-size="11" font-weight="700" fill="#E8A84C">02</text>
+    <!-- Cut / Blade Icon -->
+    <g fill="none" stroke="#E8A84C" stroke-width="1.4" stroke-linecap="round">
+      <line x1="173" y1="20" x2="191" y2="32"/>
+      <line x1="191" y1="20" x2="173" y2="32"/>
+      <circle cx="173" cy="32" r="2.2"/>
+      <circle cx="191" cy="32" r="2.2"/>
+    </g>
+    <text class="sans" x="18" y="60" font-size="16" font-weight="700" fill="#F4F1EA">Story &amp; Hook Cut</text>
+    <text class="sans" x="18" y="84" font-size="12" fill="#A8A298">Trim dead air, shape a</text>
+    <text class="sans" x="18" y="102" font-size="12" fill="#A8A298">compelling opening hook</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M473 136 L483 136 M479 131 L484 136 L479 141" fill="none" stroke="#E8A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+
+  <!-- Stage 03 -->
+  <g transform="translate(490, 70)">
+    <rect x="0" y="0" width="208" height="132" rx="11" fill="#17171B" stroke="#2C2A26" stroke-width="1"/>
+    <rect x="0" y="0" width="132" height="3" rx="1.5" fill="url(#stepBar)"/>
+    <text class="mono" x="18" y="30" font-size="11" font-weight="700" fill="#E8A84C">03</text>
+    <!-- Captions Icon -->
+    <rect x="171" y="19" width="22" height="15" rx="2.5" fill="none" stroke="#E8A84C" stroke-width="1.4"/>
+    <line x1="175" y1="26" x2="189" y2="26" stroke="#E8A84C" stroke-width="1.4"/>
+    <line x1="175" y1="30" x2="184" y2="30" stroke="#E8A84C" stroke-width="1.4"/>
+    <text class="sans" x="18" y="60" font-size="16" font-weight="700" fill="#F4F1EA">Captions &amp; Motion</text>
+    <text class="sans" x="18" y="84" font-size="12" fill="#A8A298">Branded subtitles, clean</text>
+    <text class="sans" x="18" y="102" font-size="12" fill="#A8A298">callouts &amp; lower thirds</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <path d="M704 136 L714 136 M710 131 L715 136 L710 141" fill="none" stroke="#E8A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+
+  <!-- Stage 04 -->
+  <g transform="translate(721, 70)">
+    <rect x="0" y="0" width="208" height="132" rx="11" fill="#17171B" stroke="#2C2A26" stroke-width="1"/>
+    <rect x="0" y="0" width="168" height="3" rx="1.5" fill="url(#stepBar)"/>
+    <text class="mono" x="18" y="30" font-size="11" font-weight="700" fill="#E8A84C">04</text>
+    <!-- Color Wheels Icon -->
+    <g fill="none" stroke="#E8A84C" stroke-width="1.3">
+      <circle cx="177" cy="24" r="4.5"/>
+      <circle cx="187" cy="24" r="4.5"/>
+      <circle cx="182" cy="31" r="4.5"/>
+    </g>
+    <text class="sans" x="18" y="60" font-size="16" font-weight="700" fill="#F4F1EA">Grade &amp; Mix</text>
+    <text class="sans" x="18" y="84" font-size="12" fill="#A8A298">Natural skin tones, warm</text>
+    <text class="sans" x="18" y="102" font-size="12" fill="#A8A298">contrast &amp; -14 LUFS voice</text>
+  </g>
+
+  <!-- Arrow 4 -->
+  <path d="M935 136 L945 136 M941 131 L946 136 L941 141" fill="none" stroke="#E8A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+
+  <!-- Stage 05 -->
+  <g transform="translate(952, 70)">
+    <rect x="0" y="0" width="220" height="132" rx="11" fill="#1A1713" stroke="#E8A84C" stroke-opacity="0.55" stroke-width="1"/>
+    <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#stepBar)"/>
+    <text class="mono" x="18" y="30" font-size="11" font-weight="700" fill="#F7C66C">05</text>
+    <!-- Export Check Icon -->
+    <rect x="182" y="18" width="20" height="16" rx="2.5" fill="none" stroke="#F7C66C" stroke-width="1.4"/>
+    <path d="M187 26 L190.5 29.5 L197 22.5" fill="none" stroke="#57A695" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="sans" x="18" y="60" font-size="16" font-weight="700" fill="#F4F1EA">Deliver &amp; Ship</text>
+    <text class="sans" x="18" y="84" font-size="12" fill="#C9C2B6">9:16, 1:1 &amp; 16:9 masters,</text>
+    <text class="sans" x="18" y="102" font-size="12" fill="#C9C2B6">SRT file &amp; cover thumbnail</text>
+  </g>
+</svg>

@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Sikder — Video Editor | Documentary &amp; LinkedIn Storytelling</title>
+  <desc id="banner-desc">Cinematic dark studio GitHub profile banner for Sikder with warm amber accents, timecode HUD, preview monitor, and animated editing timeline.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="55%" stop-color="#0E0E10"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </linearGradient>
+
+    <radialGradient id="amberKeyLight" cx="80%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#E8A84C" stop-opacity="0.20"/>
+      <stop offset="45%" stop-color="#B8731E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0E0E10" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="warmFillLeft" cx="12%" cy="62%" r="38%">
+      <stop offset="0%" stop-color="#E8A84C" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0E0E10" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="amberBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8842B"/>
+      <stop offset="55%" stop-color="#E8A84C"/>
+      <stop offset="100%" stop-color="#F7C66C"/>
+    </linearGradient>
+
+    <linearGradient id="monitorScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1C19"/>
+      <stop offset="55%" stop-color="#131214"/>
+      <stop offset="100%" stop-color="#0F0F12"/>
+    </linearGradient>
+
+    <linearGradient id="playheadLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7C66C" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#E8A84C" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="topAccentFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8A84C" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#E8A84C" stop-opacity="0.8"/>
+      <stop offset="78%" stop-color="#F7C66C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E8A84C" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#3A3630" opacity="0.42"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="354" rx="18"/>
+    </clipPath>
+
+    <clipPath id="screenClip">
+      <rect x="820" y="72" width="308" height="164" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, monospace;
+    }
+    @keyframes recPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes playheadScrub {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(520px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes eqA {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes eqB {
+      0%, 100% { transform: scaleY(0.85); }
+      45% { transform: scaleY(0.32); }
+    }
+    @keyframes eqC {
+      0%, 100% { transform: scaleY(0.55); }
+      55% { transform: scaleY(0.95); }
+    }
+    @keyframes ringBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.72; }
+    }
+    .rec-dot {
+      animation: recPulse 1.8s ease-in-out infinite;
+    }
+    .playhead {
+      animation: playheadScrub 18s ease-in-out infinite;
+    }
+    .meter-bar {
+      transform-box: fill-box;
+      transform-origin: bottom;
+    }
+    .m1 { animation: eqA 1.7s ease-in-out infinite; }
+    .m2 { animation: eqB 1.3s ease-in-out infinite; }
+    .m3 { animation: eqC 1.9s ease-in-out infinite; }
+    .m4 { animation: eqA 1.4s ease-in-out infinite 0.3s; }
+    .m5 { animation: eqB 1.8s ease-in-out infinite 0.2s; }
+    .play-ring {
+      animation: ringBreath 3.6s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rec-dot, .playhead, .m1, .m2, .m3, .m4, .m5, .play-ring {
+        animation: none;
+      }
+      .playhead {
+        transform: translateX(260px);
+      }
+    }
+  </style>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="1198" height="354" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="1198" height="354" fill="url(#dotGrid)"/>
+    <rect x="1" y="1" width="1198" height="354" fill="url(#amberKeyLight)"/>
+    <rect x="1" y="1" width="1198" height="354" fill="url(#warmFillLeft)"/>
+
+    <!-- Subtle top hairline shimmer -->
+    <rect x="1" y="1" width="1198" height="2" fill="url(#topAccentFade)"/>
+
+    <!-- Top Studio HUD Bar -->
+    <rect x="1" y="3" width="1198" height="40" fill="#0B0B0D" fill-opacity="0.62"/>
+    <line x1="1" y1="43" x2="1199" y2="43" stroke="#252320" stroke-width="1"/>
+
+    <!-- HUD Left -->
+    <circle class="rec-dot" cx="34" cy="23" r="4.5" fill="#E05A47"/>
+    <text class="mono" x="46" y="27" font-size="11" letter-spacing="1.2">
+      <tspan font-weight="700" letter-spacing="1.6" fill="#E05A47">REC</tspan>
+      <tspan dx="10" fill="#736E66">·  SEQUENCE 01  ·  24 FPS  ·  4K MASTER</tspan>
+    </text>
+
+    <!-- HUD Right -->
+    <text class="mono" x="1166" y="27" text-anchor="end" font-size="11" letter-spacing="1.1">
+      <tspan fill="#57A695">●</tspan>
+      <tspan dx="5" fill="#8C867C">READY</tspan>
+      <tspan dx="12" font-weight="600" fill="#E8A84C">00:01:24:18</tspan>
+    </text>
+
+    <!-- Viewfinder Corner Crop Marks -->
+    <g stroke="#E8A84C" stroke-width="1.6" fill="none" opacity="0.58">
+      <path d="M 32 72 L 32 60 L 44 60"/>
+      <path d="M 1168 72 L 1168 60 L 1156 60"/>
+      <path d="M 32 246 L 32 258 L 44 258"/>
+      <path d="M 1168 246 L 1168 258 L 1156 258"/>
+    </g>
+
+    <!-- Left Content Column -->
+    <!-- Eyebrow Pill -->
+    <rect x="64" y="76" width="372" height="26" rx="13" fill="#E8A84C" fill-opacity="0.11" stroke="#E8A84C" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="79" cy="89" r="3" fill="#E8A84C"/>
+    <text class="mono" x="90" y="93" font-size="10.5" font-weight="600" letter-spacing="1.3" fill="#F2C070">VIDEO EDITOR  ·  DOCUMENTARY &amp; LINKEDIN</text>
+
+    <!-- Name / Brand Title -->
+    <text class="sans" x="62" y="158" font-size="56" font-weight="800" letter-spacing="-1.6" fill="#F4F1EA">SIKDER</text>
+
+    <!-- Amber Accent Bar Under Name -->
+    <rect x="64" y="172" width="84" height="3.5" rx="1.75" fill="url(#amberBar)"/>
+
+    <!-- Subtitle -->
+    <text class="sans" x="64" y="206" font-size="19.5" font-weight="400" fill="#C9C2B6">
+      Crafting documentary essays, founder videos &amp; scroll-stopping edits.
+    </text>
+
+    <!-- Capabilities Row -->
+    <text class="mono" x="64" y="236" font-size="12" letter-spacing="0.35">
+      <tspan fill="#E8A84C">Documentary Essays</tspan>
+      <tspan dx="10" fill="#59544C">·</tspan>
+      <tspan dx="10" fill="#A8A298">LinkedIn Clips</tspan>
+      <tspan dx="10" fill="#59544C">·</tspan>
+      <tspan dx="10" fill="#A8A298">Color &amp; Audio</tspan>
+      <tspan dx="10" fill="#59544C">·</tspan>
+      <tspan dx="10" fill="#A8A298">16:9 · 9:16</tspan>
+    </text>
+
+    <!-- Right Preview Monitor Widget -->
+    <rect x="812" y="64" width="324" height="190" rx="13" fill="#141417" stroke="#2D2B27" stroke-width="1.2"/>
+    <g clip-path="url(#screenClip)">
+      <rect x="820" y="72" width="308" height="164" fill="url(#monitorScreen)"/>
+
+      <!-- Subtle Anamorphic Frame Guides -->
+      <line x1="820" y1="96" x2="1128" y2="96" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+      <line x1="820" y1="212" x2="1128" y2="212" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+      <!-- Rule of Thirds Hairlines -->
+      <line x1="922" y1="72" x2="922" y2="236" stroke="#E8A84C" stroke-opacity="0.07" stroke-dasharray="3 4"/>
+      <line x1="1026" y1="72" x2="1026" y2="236" stroke="#E8A84C" stroke-opacity="0.07" stroke-dasharray="3 4"/>
+
+      <!-- Subtle Warm Backlight Behind Play Button -->
+      <circle cx="974" cy="154" r="54" fill="#E8A84C" fill-opacity="0.08"/>
+      <circle class="play-ring" cx="974" cy="154" r="34" fill="none" stroke="#E8A84C" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="974" cy="154" r="24" fill="#E8A84C" fill-opacity="0.14" stroke="#E8A84C" stroke-width="1.5"/>
+      <polygon points="969,144 969,164 986,154" fill="#F4F1EA"/>
+
+      <!-- Safe Frame Crosshairs Inside Monitor -->
+      <g stroke="#F4F1EA" stroke-opacity="0.28" stroke-width="1">
+        <path d="M 838 112 L 838 104 L 846 104"/>
+        <path d="M 1110 112 L 1110 104 L 1102 104"/>
+        <path d="M 838 196 L 838 204 L 846 204"/>
+        <path d="M 1110 196 L 1110 204 L 1102 204"/>
+      </g>
+
+      <!-- Tiny Monitor Labels -->
+      <text class="mono" x="836" y="88" font-size="9.5" letter-spacing="0.8" fill="#8C867C">SIKDER_SHOWREEL_2026.mp4</text>
+      <text class="mono" x="1112" y="88" text-anchor="end" font-size="9.5" letter-spacing="0.8" fill="#E8A84C">-14 LUFS</text>
+
+      <!-- Animated Audio Level Meter -->
+      <g transform="translate(838, 134)">
+        <rect class="meter-bar m1" x="0" y="22" width="4" height="24" rx="1.5" fill="#E8A84C"/>
+        <rect class="meter-bar m2" x="7" y="14" width="4" height="32" rx="1.5" fill="#E8A84C" opacity="0.85"/>
+        <rect class="meter-bar m3" x="14" y="28" width="4" height="18" rx="1.5" fill="#57A695" opacity="0.85"/>
+        <rect class="meter-bar m4" x="21" y="18" width="4" height="28" rx="1.5" fill="#E8A84C" opacity="0.72"/>
+        <rect class="meter-bar m5" x="28" y="26" width="4" height="20" rx="1.5" fill="#57A695" opacity="0.78"/>
+      </g>
+
+      <!-- Subtle Resolution Spec Bottom -->
+      <text class="mono" x="836" y="228" font-size="9" letter-spacing="0.9" fill="#736E66">H.264  ·  1080×1920 / 4K</text>
+      <text class="mono" x="1112" y="228" text-anchor="end" font-size="9" letter-spacing="0.8" fill="#57A695">● CAPTIONS</text>
+    </g>
+
+    <!-- Bottom Monitor Status Footer Strip -->
+    <text class="mono" x="824" y="248" font-size="9" letter-spacing="0.9" fill="#736E66">LUT: KODAK_WARM_2383</text>
+    <text class="mono" x="1124" y="248" text-anchor="end" font-size="9" letter-spacing="0.9" fill="#9E988E">FIT 100%</text>
+
+    <!-- Bottom NLE Timeline Area -->
+    <rect x="1" y="269" width="1198" height="86" fill="#0B0B0D" fill-opacity="0.88"/>
+    <line x1="1" y1="269" x2="1199" y2="269" stroke="#252320" stroke-width="1"/>
+
+    <!-- Track Labels -->
+    <text class="mono" x="28" y="303" font-size="9.5" font-weight="600" fill="#736E66">V2</text>
+    <text class="mono" x="28" y="323" font-size="9.5" font-weight="600" fill="#E8A84C">V1</text>
+    <text class="mono" x="28" y="343" font-size="9.5" font-weight="600" fill="#736E66">A1</text>
+
+    <!-- Timecode Ruler -->
+    <g stroke="#34322D" stroke-width="1">
+      <line x1="64" y1="283" x2="1136" y2="283"/>
+      <!-- Major Ticks -->
+      <line x1="64" y1="274" x2="64" y2="283"/>
+      <line x1="217" y1="274" x2="217" y2="283"/>
+      <line x1="370" y1="274" x2="370" y2="283"/>
+      <line x1="523" y1="274" x2="523" y2="283"/>
+      <line x1="676" y1="274" x2="676" y2="283"/>
+      <line x1="829" y1="274" x2="829" y2="283"/>
+      <line x1="982" y1="274" x2="982" y2="283"/>
+      <line x1="1136" y1="274" x2="1136" y2="283"/>
+      <!-- Minor Ticks -->
+      <line x1="140" y1="278" x2="140" y2="283"/>
+      <line x1="293" y1="278" x2="293" y2="283"/>
+      <line x1="446" y1="278" x2="446" y2="283"/>
+      <line x1="599" y1="278" x2="599" y2="283"/>
+      <line x1="752" y1="278" x2="752" y2="283"/>
+      <line x1="905" y1="278" x2="905" y2="283"/>
+      <line x1="1059" y1="278" x2="1059" y2="283"/>
+    </g>
+
+    <g class="mono" font-size="8.5" fill="#635E56">
+      <text x="68" y="279">00:00</text>
+      <text x="221" y="279">00:15</text>
+      <text x="374" y="279">00:30</text>
+      <text x="527" y="279">00:45</text>
+      <text x="680" y="279">01:00</text>
+      <text x="833" y="279">01:15</text>
+      <text x="986" y="279">01:30</text>
+      <text x="1132" y="279" text-anchor="end">01:45</text>
+    </g>
+
+    <!-- Track V2: Captions & Motion Graphics -->
+    <g>
+      <rect x="64" y="291" width="128" height="14" rx="3" fill="#E8A84C" fill-opacity="0.22" stroke="#E8A84C" stroke-opacity="0.5" stroke-width="0.9"/>
+      <rect x="200" y="291" width="76" height="14" rx="3" fill="#E8A84C" fill-opacity="0.22" stroke="#E8A84C" stroke-opacity="0.5" stroke-width="0.9"/>
+      <rect x="332" y="291" width="154" height="14" rx="3" fill="#E8A84C" fill-opacity="0.28" stroke="#E8A84C" stroke-opacity="0.65" stroke-width="0.9"/>
+      <rect x="548" y="291" width="112" height="14" rx="3" fill="#E8A84C" fill-opacity="0.22" stroke="#E8A84C" stroke-opacity="0.5" stroke-width="0.9"/>
+      <rect x="748" y="291" width="142" height="14" rx="3" fill="#E8A84C" fill-opacity="0.22" stroke="#E8A84C" stroke-opacity="0.5" stroke-width="0.9"/>
+      <rect x="944" y="291" width="116" height="14" rx="3" fill="#E8A84C" fill-opacity="0.22" stroke="#E8A84C" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text class="mono" x="72" y="301" font-size="7.5" fill="#F2C070">HOOK TITLE</text>
+      <text class="mono" x="340" y="301" font-size="7.5" fill="#F7C66C">KINETIC CAPTIONS</text>
+      <text class="mono" x="556" y="301" font-size="7.5" fill="#F2C070">LOWER THIRD</text>
+      <text class="mono" x="952" y="301" font-size="7.5" fill="#F2C070">OUTRO CTA</text>
+    </g>
+
+    <!-- Track V1: Main Footage Clips -->
+    <g>
+      <rect x="64" y="311" width="212" height="15" rx="3" fill="#232220" stroke="#36332E" stroke-width="0.9"/>
+      <rect x="280" y="311" width="256" height="15" rx="3" fill="#2E2519" stroke="#E8A84C" stroke-opacity="0.8" stroke-width="1"/>
+      <rect x="540" y="311" width="194" height="15" rx="3" fill="#232220" stroke="#36332E" stroke-width="0.9"/>
+      <rect x="738" y="311" width="204" height="15" rx="3" fill="#232220" stroke="#36332E" stroke-width="0.9"/>
+      <rect x="946" y="311" width="190" height="15" rx="3" fill="#232220" stroke="#36332E" stroke-width="0.9"/>
+      <text class="mono" x="72" y="321.5" font-size="7.5" fill="#8C867C">A-ROLL_HOOK.mov</text>
+      <text class="mono" x="288" y="321.5" font-size="7.5" fill="#F7C66C">FOUNDER_INSIGHT_KEY.mov</text>
+      <text class="mono" x="548" y="321.5" font-size="7.5" fill="#8C867C">B-ROLL_STUDIO.mov</text>
+      <text class="mono" x="746" y="321.5" font-size="7.5" fill="#8C867C">CASE_STUDY_CUT.mov</text>
+      <text class="mono" x="954" y="321.5" font-size="7.5" fill="#8C867C">END_SLATE.mov</text>
+    </g>
+
+    <!-- Track A1: Stylized Audio Waveform -->
+    <g fill="#5E5951">
+      <rect x="64" y="332" width="1072" height="14" rx="3" fill="#17171A" stroke="#282623" stroke-width="0.8"/>
+      <!-- Waveform Bars -->
+      <path fill="#6A645B" d="M74 337h2v4h-2zM81 335h2v8h-2zM88 336h2v6h-2zM95 334h2v10h-2zM102 337h2v4h-2zM109 335h2v8h-2zM116 333h2v12h-2zM123 336h2v6h-2zM130 335h2v8h-2zM137 338h2v2h-2zM144 335h2v8h-2zM151 334h2v10h-2zM158 336h2v6h-2zM165 334h2v10h-2zM172 337h2v4h-2zM179 335h2v8h-2zM186 336h2v6h-2zM193 335h2v8h-2zM200 334h2v10h-2zM207 337h2v4h-2zM214 336h2v6h-2zM221 335h2v8h-2zM228 337h2v4h-2zM235 334h2v10h-2zM242 336h2v6h-2zM249 337h2v4h-2zM256 335h2v8h-2zM263 336h2v6h-2zM270 338h2v2h-2zM548 336h2v6h-2zM555 335h2v8h-2zM562 334h2v10h-2zM569 336h2v6h-2zM576 337h2v4h-2zM583 335h2v8h-2zM590 334h2v10h-2zM597 336h2v6h-2zM604 335h2v8h-2zM611 337h2v4h-2zM618 334h2v10h-2zM625 336h2v6h-2zM632 335h2v8h-2zM639 336h2v6h-2zM646 338h2v2h-2zM653 335h2v8h-2zM660 334h2v10h-2zM667 336h2v6h-2zM674 335h2v8h-2zM681 337h2v4h-2zM688 336h2v6h-2zM695 334h2v10h-2zM702 336h2v6h-2zM709 335h2v8h-2zM716 337h2v4h-2zM723 336h2v6h-2zM746 335h2v8h-2zM753 334h2v10h-2zM760 336h2v6h-2zM767 337h2v4h-2zM774 335h2v8h-2zM781 334h2v10h-2zM788 336h2v6h-2zM795 335h2v8h-2zM802 338h2v2h-2zM809 336h2v6h-2zM816 334h2v10h-2zM823 335h2v8h-2zM830 336h2v6h-2zM837 337h2v4h-2zM844 335h2v8h-2zM851 336h2v6h-2zM858 334h2v10h-2zM865 335h2v8h-2zM872 337h2v4h-2zM879 336h2v6h-2zM886 334h2v10h-2zM893 335h2v8h-2zM900 336h2v6h-2zM907 337h2v4h-2zM914 335h2v8h-2zM921 336h2v6h-2zM928 334h2v10h-2zM954 336h2v6h-2zM961 335h2v8h-2zM968 334h2v10h-2zM975 336h2v6h-2zM982 335h2v8h-2zM989 337h2v4h-2zM996 336h2v6h-2zM1003 334h2v10h-2zM1010 335h2v8h-2zM1017 337h2v4h-2zM1024 336h2v6h-2zM1031 335h2v8h-2zM1038 336h2v6h-2zM1045 338h2v2h-2zM1052 335h2v8h-2zM1059 336h2v6h-2zM1066 337h2v4h-2zM1073 336h2v6h-2zM1080 335h2v8h-2zM1087 337h2v4h-2zM1094 336h2v6h-2zM1101 337h2v4h-2zM1108 338h2v2h-2zM1115 338h2v2h-2zM1122 338h2v2h-2z"/>
+      <!-- Highlighted Active Clip Waveform -->
+      <path fill="#E8A84C" opacity="0.88" d="M286 336h2v6h-2zM293 334h2v10h-2zM300 335h2v8h-2zM307 333h2v12h-2zM314 335h2v8h-2zM321 336h2v6h-2zM328 333h2v12h-2zM335 334h2v10h-2zM342 336h2v6h-2zM349 334h2v10h-2zM356 335h2v8h-2zM363 333h2v12h-2zM370 335h2v8h-2zM377 334h2v10h-2zM384 336h2v6h-2zM391 333h2v12h-2zM398 335h2v8h-2zM405 334h2v10h-2zM412 336h2v6h-2zM419 335h2v8h-2zM426 333h2v12h-2zM433 335h2v8h-2zM440 334h2v10h-2zM447 336h2v6h-2zM454 335h2v8h-2zM461 333h2v12h-2zM468 334h2v10h-2zM475 336h2v6h-2zM482 335h2v8h-2zM489 334h2v10h-2zM496 336h2v6h-2zM503 335h2v8h-2zM510 333h2v12h-2zM517 335h2v8h-2zM524 336h2v6h-2z"/>
+    </g>
+
+    <!-- Animated Playhead -->
+    <g class="playhead">
+      <polygon points="154,274 166,274 166,281 160,287 154,281" fill="#F7C66C"/>
+      <line x1="160" y1="286" x2="160" y2="351" stroke="url(#playheadLine)" stroke-width="1.8"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="354" rx="18" fill="none" stroke="#2A2926" stroke-width="1.2"/>
+</svg>
